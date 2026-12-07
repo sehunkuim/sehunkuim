@@ -3,12 +3,12 @@
 
 # Hi there! 👋 I'm Sehun Kim
 
-서울과학기술대학교 `인공지능응용학과` · AI/ML Engineer Track
+Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 
 <a href="mailto:sehun7079@naver.com"><img src="https://img.shields.io/badge/Email-sehun7079%40naver.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 <a href="https://github.com/sehunkuim"><img src="https://img.shields.io/badge/GitHub-sehunkuim-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://aing.uk"><img src="https://img.shields.io/badge/A.ING-aing.uk-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-<a href="https://xinote.ai"><img src="https://img.shields.io/badge/Xinote-xinote.ai-6A5ACD?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://singlate.com"><img src="https://img.shields.io/badge/Singlate-singlate.com-181717?style=for-the-badge" alt="Singlate" /></a>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
@@ -27,9 +27,9 @@
 </div>
 
 ## About
-- SeoulTech A.A.I 2nd grade
+- Second-year student in Applied Artificial Intelligence at Seoul National University of Science and Technology (SeoulTech).
 - President of **A.ING**, a 140-member AI club (2026)
-- Founder and Team Lead of startup club team **EAO** — **U300 (학생 창업유망팀 300+) 최종 합격** (2026)
+- Founder and team lead of **EAO**, a student startup team selected for **U300** (2026).
 - Built and launched the official A.ING website: https://aing.uk
 - Built and launched the EAO project
 - Built and deployed the partner organization website for **bunchang.co** (`Next.js`, `TypeScript`)
@@ -37,22 +37,29 @@
 ## Competition Highlights
 | Year | Competition | Result | Detail |
 |---|---|---:|---|
-| 2026 | 학생 창업유망팀 300+ (U300) — Team EAO | ✅ **최종 합격** | [Xinote](https://xinote.ai) |
-| 2026 | 모두의 창업 | 🥈 **1차 서류 합격 200만원 지원** | [Xinote](https://xinote.ai) |
-| 2026 | LG Aimers 8기 모델 경량화 | 🥈 **2등 / 1,537명** | [Solution](https://github.com/sehunkuim/lg-aimers-8th-solution) |
-| 2026 | 제3회 국민대학교 AI빅데이터 분석 경진대회 | 🥈 **2등 / 1,803명** | [Solution](https://github.com/sehunkuim/dacon-kookmin-comovement-solution) |
-| 2026 | Kaggle Seoultech ML 2차 (Audio Classification) | 🥇 **1등 / 86명** | [Solution](https://github.com/sehunkuim/kaggle-audio-classification-2026) |
-| 2026 | Kaggle Seoultech ML 1차 (Bike Rental Demand Forecast) | 🥇 **1등 / 90명** | [Solution](https://github.com/sehunkuim/kaggle-bike-rental-demand-forecast) |
-| 2026 | 제3회 풍력발전량 예측 AI 경진대회 — BARAM 2026 | **Private 4등 / 1,622** | 알고리즘 · 사전 워크샵 · 정형 · 회귀 · 에너지 · 정산금 · NMAE |
-| 2026 | 서울시립대 공개 AI 경진대회 (Track1) | 🥈 **6등 / 1,652명** | [Solution](https://github.com/sehunkuim/uos-soccer-dual-tower-solution) |
+| 2026 | Promising Student Startup Teams 300+ (U300) — Team EAO | **Final selection** | [Singlate](https://singlate.com) |
+| 2026 | Startup for Everyone | **Passed first-round application screening · KRW 2 million in support** | [Singlate](https://singlate.com) |
+| 2026 | LG Aimers Season 8 (Model Compression) | 🥈 **2nd / 1,537** | [Solution](https://github.com/sehunkuim/lg-aimers-8th-solution) |
+| 2026 | 3rd Kookmin University AI and Big Data Analytics Competition | 🥈 **2nd / 1,803** | [Solution](https://github.com/sehunkuim/dacon-kookmin-comovement-solution) |
+| 2026 | SeoulTech ML on Kaggle, Round 2 (Audio Classification) | 🥇 **1st / 86** | [Solution](https://github.com/sehunkuim/kaggle-audio-classification-2026) |
+| 2026 | SeoulTech ML on Kaggle, Round 1 (Bike Rental Demand Forecast) | 🥇 **1st / 90** | [Solution](https://github.com/sehunkuim/kaggle-bike-rental-demand-forecast) |
+| 2026 | 3rd Wind Power Forecasting AI Competition (BARAM 2026) | **4th / 1,622 (private leaderboard)** | Tabular regression for wind power forecasting, evaluated with NMAE |
+| 2026 | University of Seoul Open AI Competition (Track 1) | 🥈 **6th / 1,652** | [Solution](https://github.com/sehunkuim/uos-soccer-dual-tower-solution) |
 
+## Singlate on Hugging Face
 
+I develop speech and document models for [Singlate](https://singlate.com). The model cards describe usage, evaluations, and limitations.
+
+| Model | Task |
+| --- | --- |
+| [Singlate ASR Korean Long-Distance 1.7B](https://huggingface.co/Singlate/Singlate-ASR-Korean-LongDistance-1.7B) | Korean and English speech recognition for distant microphones, reverberant rooms, and noisy recordings |
+| [Singlate Realtime Translate Ko–En 1.7B](https://huggingface.co/Singlate/Singlate-Realtime-Translate-KoEn-1.7B) | Bidirectional Korean–English speech translation and speech recognition |
+| [Singlate OCR KoEnJa ScanDocument](https://huggingface.co/Singlate/Singlate-OCR-KoEnJa-ScanDocument) | Korean, English, and Japanese text-line recognition for scans, digital documents, and photos |
 
 ## Related Projects
 
 | Project | Link | Core Benchmark | Performance Gain |
 |---|---|---|---|
-| Xinote Model Training & Benchmarks | [Results](https://github.com/sehunkuim/xinote-model-benchmarks) | OCR · Formula · Layout · ASR · JEV, 59개 범위별 비교 | Loss·하이퍼파라미터·학습 전후 그래프 공개, 데이터·학습 코드·가중치 비공개 |
 | Qwen VL 4B QLoRA Fine-tuning | [Repository](https://github.com/sehunkuim/qwen-vl-4b-qlora-finetuning) | ROUGE-L F1 `0.260`, Token F1 `0.413`, BLEU-1 `0.462` | ROUGE-L `+0.035`, Token F1 `+0.055`, BLEU-1 `+0.063`, hallucination `-15pp` |
 | RAG + Reranker + Image Routing (`OCR_VL23`) | [Repository](https://github.com/sehunkuim/ocr-vl23-rag-reranker-overview) | Aggregate score `101.0 / 102.0` | Stable multi-intent routing and high retrieval consistency on benchmark set |
 | IoU-based Layout Postprocessing (`OCR_VL23`) | [Repository](https://github.com/sehunkuim/ocr-vl23-iou-layout-overview) | Intent match `99.6%`, vision-match pass `91.7%` (11/12), no-hallucination pass `99.6%` | Layout alignment improved with IoU matching and deduped region routing |
