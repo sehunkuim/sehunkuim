@@ -22,9 +22,9 @@ Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 </div>
 
 <div align="center">
-<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/main_profile_photo_ot1.jpg" width="360" alt="Sehun main photo" />
-<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/sa_7d2039811.jpg" width="360" alt="LG Aimers Team Presentation" />
-<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/kookmin_bigdata_award_2025.jpg" height="250" alt="Kookmin University AI and Big Data Analytics Competition — Dean's Award, Graduate School of Business Administration" />
+<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/main_profile_photo_ot1.jpg" height="220" alt="Sehun main photo" />
+<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/sa_7d2039811.jpg" height="220" alt="LG Aimers Team Presentation" />
+<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/kookmin_bigdata_award_2025.jpg" height="220" alt="Kookmin University AI and Big Data Analytics Competition — Dean's Award, Graduate School of Business Administration" />
 </div>
 
 ## About
