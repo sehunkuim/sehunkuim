@@ -24,6 +24,7 @@ Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 <div align="center">
 <img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/main_profile_photo_ot1.jpg" width="360" alt="Sehun main photo" />
 <img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/sa_7d2039811.jpg" width="360" alt="LG Aimers Team Presentation" />
+<img src="https://raw.githubusercontent.com/sehunkuim/sehunkuim/main/assets/kookmin_bigdata_award_2025.jpg" height="250" alt="Kookmin University AI and Big Data Analytics Competition — Dean's Award, Graduate School of Business Administration" />
 </div>
 
 ## About
@@ -40,7 +41,7 @@ Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 | 2026 | Promising Student Startup Teams 300+ (U300) — Team EAO | **Final selection** | [Singlate](https://singlate.com) |
 | 2026 | Startup for Everyone | **Passed first-round application screening · KRW 2 million in support** | [Singlate](https://singlate.com) |
 | 2026 | LG Aimers Season 8 (Model Compression) | 🥈 **2nd / 1,537** | [Solution](https://github.com/sehunkuim/lg-aimers-8th-solution) |
-| 2026 | 3rd Kookmin University AI and Big Data Analytics Competition | 🥈 **2nd / 1,803** | [Solution](https://github.com/sehunkuim/dacon-kookmin-comovement-solution) |
+| 2026 | 3rd Kookmin University AI and Big Data Analytics Competition | 🥈 **2nd / 1,803** · Dean's Award, Kookmin University Graduate School of Business Administration | [Solution](https://github.com/sehunkuim/dacon-kookmin-comovement-solution) |
 | 2026 | SeoulTech ML on Kaggle, Round 2 (Audio Classification) | 🥇 **1st / 86** | [Solution](https://github.com/sehunkuim/kaggle-audio-classification-2026) |
 | 2026 | SeoulTech ML on Kaggle, Round 1 (Bike Rental Demand Forecast) | 🥇 **1st / 90** | [Solution](https://github.com/sehunkuim/kaggle-bike-rental-demand-forecast) |
 | 2026 | 3rd Wind Power Forecasting AI Competition (BARAM 2026) | **4th / 1,622 (private leaderboard)** | Tabular regression for wind power forecasting, evaluated with NMAE |
