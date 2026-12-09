@@ -9,6 +9,7 @@ Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 <a href="https://github.com/sehunkuim"><img src="https://img.shields.io/badge/GitHub-sehunkuim-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://aing.uk"><img src="https://img.shields.io/badge/A.ING-aing.uk-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 <a href="https://singlate.com"><img src="https://img.shields.io/badge/Singlate-singlate.com-181717?style=for-the-badge" alt="Singlate" /></a>
+<a href="https://huggingface.co/Singlate"><img src="https://img.shields.io/badge/Hugging%20Face-Singlate-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" /></a>
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" />
@@ -50,13 +51,17 @@ Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 
 ## Singlate on Hugging Face
 
-I develop speech and document models for [Singlate](https://singlate.com). The model cards describe usage, evaluations, and limitations.
+<a href="https://huggingface.co/Singlate"><img src="https://img.shields.io/badge/Hugging%20Face-Singlate-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Singlate on Hugging Face" /></a>
 
-| Model | Task |
-| --- | --- |
-| [Singlate ASR Korean Long-Distance 1.7B](https://huggingface.co/Singlate/Singlate-ASR-Korean-LongDistance-1.7B) | Korean and English speech recognition for distant microphones, reverberant rooms, and noisy recordings |
-| [Singlate Realtime Translate Ko–En 1.7B](https://huggingface.co/Singlate/Singlate-Realtime-Translate-KoEn-1.7B) | Bidirectional Korean–English speech translation and speech recognition |
-| [Singlate OCR KoEnJa ScanDocument](https://huggingface.co/Singlate/Singlate-OCR-KoEnJa-ScanDocument) | Korean, English, and Japanese text-line recognition for scans, digital documents, and photos |
+I develop speech and document models for [Singlate](https://singlate.com) and publish them at [huggingface.co/Singlate](https://huggingface.co/Singlate). The model cards describe usage, evaluations, and limitations. Download counts update live.
+
+| Model | Type | Task | Downloads |
+| --- | --- | --- | --- |
+| [Singlate ASR Korean Long-Distance 1.7B](https://huggingface.co/Singlate/Singlate-ASR-Korean-LongDistance-1.7B) | Speech recognition | Korean and English speech recognition for distant microphones, reverberant rooms, and noisy recordings | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FSinglate%2FSinglate-ASR-Korean-LongDistance-1.7B&query=%24.downloads&label=downloads&color=FFD21E&logo=huggingface&logoColor=black" alt="downloads" /> |
+| [Singlate Realtime Translate Ko–En 1.7B](https://huggingface.co/Singlate/Singlate-Realtime-Translate-KoEn-1.7B) | Speech translation | Bidirectional Korean–English speech translation and speech recognition | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FSinglate%2FSinglate-Realtime-Translate-KoEn-1.7B&query=%24.downloads&label=downloads&color=FFD21E&logo=huggingface&logoColor=black" alt="downloads" /> |
+| [Singlate ASR Mongolian 1.7B v29](https://huggingface.co/Singlate/Singlate-ASR-Mongolian-1.7B-v29) | Speech recognition | Mongolian speech recognition for lectures and noisy, reverberant rooms | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FSinglate%2FSinglate-ASR-Mongolian-1.7B-v29&query=%24.downloads&label=downloads&color=FFD21E&logo=huggingface&logoColor=black" alt="downloads" /> |
+| [Singlate OCR KoEnJa ScanDocument](https://huggingface.co/Singlate/Singlate-OCR-KoEnJa-ScanDocument) | OCR | Korean, English, and Japanese text-line recognition for scans, digital documents, and photos | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FSinglate%2FSinglate-OCR-KoEnJa-ScanDocument&query=%24.downloads&label=downloads&color=FFD21E&logo=huggingface&logoColor=black" alt="downloads" /> |
+| [Singlate Formula OCR](https://huggingface.co/Singlate/Singlate-Formula-OCR) | Formula OCR | Math formula image to LaTeX recognition (PP-FormulaNet-plus-S fine-tune) | <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fhuggingface.co%2Fapi%2Fmodels%2FSinglate%2FSinglate-Formula-OCR&query=%24.downloads&label=downloads&color=FFD21E&logo=huggingface&logoColor=black" alt="downloads" /> |
 
 ## Related Projects
 
