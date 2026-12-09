@@ -34,6 +34,7 @@ Applied Artificial Intelligence student at SeoulTech · AI/ML Engineering
 - Built and launched the official A.ING website: https://aing.uk
 - Built and launched the EAO project
 - Built and deployed the partner organization website for **bunchang.co** (`Next.js`, `TypeScript`)
+- Organizer of the **2026 AI Department Inter-University Hackathon** (Korea University, Sogang University, SeoulTech, Ewha Womans University); built and ran the event website and backend: https://www.ai-union.kr
 
 ## Competition Highlights
 | Year | Competition | Result | Detail |
